@@ -1,0 +1,269 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    background: #f7f9fd;
+    color: #050608;
+}
+
+header {
+    background: #020304;
+    color: #ffffff;
+    padding: 20px 24px;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.nav-inner-section-border {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+}
+
+.brand-row {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+
+.logo-mark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    background: #c2bfb9;
+    color: #05040a;
+    border-radius: 10px;
+    font-weight: 800;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.nav-menu a {
+    color: rgba(255,255,255,0.85);
+    text-decoration: none;
+    font-size: 0.95rem;
+}
+
+.nav-menu a:hover {
+    color: #ffffff;
+}
+
+.nav-buttons {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.login-btn,
+.hero-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 22px;
+    border-radius: 999px;
+    background: #c9de14;
+    color: #050608;
+    text-decoration: none;
+    font-weight: 600;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.login-btn i,
+.hero-cta i {
+    margin-right: 10px;
+    font-size: 1rem;
+}
+
+.login-btn:hover,
+.hero-cta:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.16);
+    background: #ffffff;
+}
+
+.hero-secondary {
+    max-width: 600px;
+    margin: 24px 0 32px;
+    line-height: 1.8;
+    font-size: 1rem;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.hero-primary {
+    color: #f0e9d6;
+     font-size: clamp(40px, 5vw, 58px);
+  line-height: 1.06;
+  font-weight: 500;
+  letter-spacing: -.01em;
+}
+.line-h{
+    width:60px;
+    height:3px;
+    background:#9e7f18;
+   margin:20px 0 20px;
+   margin-left: 8px;
+   
+}
+
+
+.hero-section {
+    position: relative;
+    background-image: url('image3.png');
+    background-color: #151a24;
+    background-size: cover;
+    background-position: center;
+    padding: 80px 24px;
+    color: #ffffff;
+    min-height: 500px;
+}
+
+
+.hero-inner-section-border {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.hero-content {
+    max-width: 620px;
+    z-index: 1;
+}
+
+.journey-figure {
+    max-width: 460px;
+      position: absolute;
+    right: 0;
+    bottom: 0;
+    
+}
+
+.journey-figure img {
+width: 100%;
+
+    border-radius: 24px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.28);
+}
+
+.services{
+    width:100%;
+    padding:65px 8%;
+    background:#111;
+    color:#fff;
+    text-align:center;
+}
+
+.services h2{
+    font-size:38px;
+    margin-bottom:10px;
+}
+
+.line{
+    width:60px;
+    height:3px;
+    background:#d4af37;
+    margin:0 auto 60px;
+}
+
+.service-box{
+    display:flex;
+    justify-content:space-between;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.card{
+    flex:1;
+    min-width:220px;
+    padding:20px;
+}
+
+.card i{
+    font-size:38px;
+    color:#d4af37;
+    margin-bottom:20px;
+}
+
+.card h3{
+    margin-bottom:15px;
+    font-size:20px;
+}
+
+.card p{
+    color:#bdbdbd;
+    line-height:1.8;
+}
+
+@media (max-width:480px){
+
+    header{
+        padding:15px;
+    }
+
+    .logo{
+        font-size:18px;
+    }
+
+    .logo-mark{
+        width:32px;
+        height:32px;
+    }
+
+    .hero-section{
+        padding:40px 15px;
+    }
+
+    .hero-primary{
+        font-size:28px;
+        line-height:1.3;
+    }
+
+    .hero-secondary{
+        font-size:15px;
+    }
+
+    .login-btn,
+    .hero-cta{
+        width:100%;
+        padding:14px;
+    }
+
+    .journey-figure{
+        max-width:220px;
+    }
+
+    .services h2{
+        font-size:28px;
+    }
+
+    .card h3{
+        font-size:18px;
+    }
+
+    .card p{
+        font-size:14px;
+    }
+
+}
