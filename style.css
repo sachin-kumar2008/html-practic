@@ -279,6 +279,295 @@ header {
     border-radius: 999px;
 }
 
+/* card section */
+
+.card-section {
+    display: flex;
+    justify-content: center;
+}
+
+.card-container {
+    width: 100%;
+    max-width: 1200px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, .08);
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.stat-box {
+    flex: 1;
+    padding: 40px 20px;
+    text-align: center;
+    border-right: 1px solid #eee;
+}
+
+.stat-box:last-child {
+    border-right: none;
+}
+
+.journey {
+    padding: 60px 20px;
+}
+
+.journey-content {
+    max-width: 1100px;
+    margin: auto;
+    background: #fff;
+    border-radius: 12px;
+    padding: 40px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, .08);
+}
+
+.journey-text {
+    flex: 1;
+}
+
+.journey-text h2 {
+    font-size: 36px;
+    color: #222;
+    margin-bottom: 20px;
+}
+
+.journey-text p {
+    font-size: 18px;
+    color: #555;
+    line-height: 1.8;
+}
+
+.journey-image {
+    flex: 1;
+}
+
+.journey-image img {
+    width: 100%;
+    height: 300px;
+    border-radius: 8px;
+    display: block;
+    object-fit: cover;
+}
+
+/* Service-section */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    background: #f7f9fd;
+    color: #050608;
+}
+
+header {
+    background: #020304;
+    color: #ffffff;
+    padding: 20px 24px;
+
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: 0 auto;
+
+
+}
+
+.nav-inner-section-border {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+}
+
+.brand-row {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+
+.logo-mark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    background: #c2bfb9;
+    color: #05040a;
+    border-radius: 10px;
+    font-weight: 800;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.nav-menu a {
+    color: rgba(255, 255, 255, 0.85);
+    text-decoration: none;
+    font-size: 0.95rem;
+}
+
+.nav-menu a:hover {
+    color: #ffffff;
+}
+
+.nav-buttons {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.login-btn,
+.hero-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 22px;
+    border-radius: 999px;
+    background: #c9de14;
+    color: #050608;
+    text-decoration: none;
+    font-weight: 600;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+
+
+}
+
+.service-inner-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: #111;
+    color: #fff;
+    
+}
+
+.service-content {
+    justify-content: center;
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+.line-h3 {
+    width: 60px;
+    height: 3px;
+    background: #d4af37;
+    margin: 0 auto 60px;
+    align-items: center;
+}
+
+.service-h {
+
+    padding: 30px 0;
+}
+
+.service-h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.card-service {
+    width: 270px;
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, .3);
+    height: 400px;
+    
+     
+
+}
+
+.image-box {
+    position: relative;
+}
+
+.image-box img {
+    width: 100%;
+    display: block;
+    height: 200px;
+    object-fit: cover;
+}
+
+.icon {
+    position: absolute;
+    bottom: -22px;
+    left: 18px;
+
+    width: 40px;
+    height: 40px;
+    background: #111;
+    border-radius: 14px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border: 4px solid #fff;
+}
+
+.icon i {
+    color: #d8b66b;
+    font-size: 26px;
+}
+
+.content {
+    padding: 28px 20px 20px;
+}
+
+.content h2 {
+    font-size: 24px;
+    color: #222;
+    margin-bottom: 14px;
+}
+
+.content p {
+    color: #666;
+    line-height: 1.6;
+    font-size: 15px;
+    margin-bottom: 9px;
+}
+
+.content a {
+    text-decoration: none;
+    color: #0b0202;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: .3s;
+}
+
+.content a:hover {
+    color: #42b80b;
+    gap: 12px;
+}
+
+
+
 @media (max-width:480px) {
 
     header {
