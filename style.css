@@ -414,16 +414,8 @@ header {
     text-align: center;
     color: #aaa;
     font-size: 0.95rem;
+
 }
-
-@media (max-width: 800px) {
-    .footer-container {
-        grid-template-columns: 1fr;
-    }
-}
-
-/* About page styles */
-
 .about-hero {
     max-width: 1200px;
     margin: 70px auto 50px;
@@ -1065,7 +1057,7 @@ form .submit-btn {
     border: none;
     padding: 12px 20px;
     border-radius: 50px;
-   
+
 }
 
 
@@ -1074,11 +1066,6 @@ form .submit-btn {
 form .submit-btn i {
     margin-left: 0;
 }
-
-
-
-
-
 
 @media (max-width:480px) {
 
