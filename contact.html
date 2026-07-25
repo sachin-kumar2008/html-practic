@@ -4,13 +4,23 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>footer page</title>
+    <title>Contact Us</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+    </script>
+    <script type="text/javascript">
+        (function () {
+            emailjs.init({
+                publicKey: "Fuuvxx8CmUbFAIIXx",
+            });
+        })();
+    </script>
+    <script src="scripct.js"></script>
 </head>
 
 <body>
-     <header>
+    <header>
         <div class="navbar">
             <div class="nav-inner-section-border">
                 <div class="brand-row">
@@ -91,21 +101,18 @@
 
             <form>
 
-                <input type="text" placeholder="Full Name">
-                <input type="email" placeholder="Email Address">
+                <input type="text" placeholder="Full Name" id="name">
+                <input type="email" placeholder="Email Address" id="email">
+                <input type="text" placeholder="Phone Number" id="phone">
+                <input type="text" placeholder="Subject" id="subject">
+                <textarea placeholder="Message" id="message"></textarea>
 
-                <input type="text" placeholder="Phone Number">
-                <input type="text" placeholder="Subject">
-
-                <textarea placeholder="Message"></textarea>
-
-                <button type="submit" class="submit-btn">
+                <button type="button" class="submit-btn" onclick="sendMail()">
                     Send Message
                     <i class="fa-solid fa-paper-plane"></i>
                 </button>
 
             </form>
-
         </div>
 
     </section>
@@ -140,4 +147,5 @@
         </div>
     </footer>
 </body>
+
 </html>

@@ -709,10 +709,10 @@ header {
 
 .service-box {
     max-width: 1200px;
-    margin: 20px auto;
+    margin:  auto;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 30px;
+    gap: 40px;
     padding: 0 50px;
 }
 
