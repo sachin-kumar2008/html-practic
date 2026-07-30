@@ -10,12 +10,9 @@ function sendMail() {
 
     emailjs.send("service_fhuz5xp", "template_n24vkvm", params)
         .then(function () {
-            alert("Email Sent Successfully!");
-
             document.getElementById("contact-form").reset();
         })
         .catch(function (error) {
-            alert("Failed to send email!");
             console.log(error);
         });
 }

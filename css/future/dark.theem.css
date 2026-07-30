@@ -1,0 +1,44 @@
+
+body {
+    background: #000000;
+    color: #f5f5f5;
+}
+
+header,
+.navbar,
+.site-footer {
+    background: #020304;
+}
+
+.about-hero,
+.about-stats,
+.about-story,
+.about-vision {
+    background-color: #000000;
+}
+
+.about-hero-text h1,
+.stats-card,
+.story-box,
+.vision-card,
+.highlight-card-about {
+    color: #ffffff;
+}
+
+.about-hero-description,
+.stats-card p,
+.story-box p,
+.highlight-card-about p {
+    color: #c8c8c8;
+}
+
+.stats-card,
+.highlight-card-about {
+    background: #111111;
+}
+
+.hero-cta.secondary {
+    background: #111111;
+    color: #ffffff;
+    border: 1px solid #333333;
+}

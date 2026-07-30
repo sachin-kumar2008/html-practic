@@ -1,3 +1,5 @@
+@import url("css/responsive.css");
+
 * {
     margin: 0;
     padding: 0;
@@ -8,6 +10,12 @@ body {
     font-family: "Inter", sans-serif;
     background: #f7f9fd;
     color: #050608;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
 }
 
 header {
@@ -575,105 +583,6 @@ header {
 
 /* Service-section */
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    font-family: "Inter", sans-serif;
-    background: #f7f9fd;
-    color: #050608;
-}
-
-header {
-    background: #020304;
-    color: #ffffff;
-    padding: 20px 24px;
-
-}
-
-.navbar {
-    max-width: 1200px;
-    margin: 0 auto;
-
-
-}
-
-.nav-inner-section-border {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 24px;
-}
-
-.brand-row {
-    display: flex;
-    align-items: center;
-    gap: 32px;
-}
-
-.logo {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    text-decoration: none;
-    color: #ffffff;
-    font-weight: 700;
-    font-size: 1.2rem;
-}
-
-.logo-mark {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 36px;
-    height: 36px;
-    background: #c2bfb9;
-    color: #05040a;
-    border-radius: 10px;
-    font-weight: 800;
-}
-
-.nav-menu {
-    display: flex;
-    align-items: center;
-    gap: 24px;
-}
-
-.nav-menu a {
-    color: rgba(255, 255, 255, 0.85);
-    text-decoration: none;
-    font-size: 0.95rem;
-}
-
-.nav-menu a:hover {
-    color: #ffffff;
-}
-
-.nav-buttons {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-}
-
-.login-btn,
-.hero-cta {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    padding: 12px 22px;
-    border-radius: 999px;
-    background: #c9de14;
-    color: #050608;
-    text-decoration: none;
-    font-weight: 600;
-    transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
-
-
-}
-
 .service-inner-section {
     max-width: 1400px;
     margin: 0 auto;
@@ -1067,8 +976,198 @@ form .submit-btn i {
     margin-left: 0;
 }
 
-@media (max-width:480px) {
 
+.nav-menu a {
+    position: relative;
+    padding-bottom: 4px;
+}
+
+.nav-menu a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background: #c9de14;
+    transition: width 0.25s ease;
+}
+
+.nav-menu a:hover,
+.nav-menu a.active,
+.nav-menu a[aria-current="page"] {
+    color: #ffffff;
+}
+
+.nav-menu a.active {
+    color: #ffffff important;
+    font-weight: 700;
+}
+
+.nav-menu a:hover::after,
+.nav-menu a.active::after,
+.nav-menu a[aria-current="page"]::after {
+    width: 100%;
+}
+@media (max-width: 1024px) {
+    .service-box {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 24px;
+        padding: 0 20px;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .about-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .about-hero,
+    .story-content,
+    .footer-container,
+    .card-container,
+    .contact {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 25px;
+    }
+
+    .about-hero,
+    .story-content {
+        justify-content: center;
+    }
+
+    .footer-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .form-box,
+    .left-side {
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-inner-section-border,
+    .brand-row,
+    .nav-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .nav-menu {
+        display: none;
+    }
+
+    .nav-buttons {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .hero-section {
+        padding: 50px 18px;
+    }
+
+    .hero-inner-section-border,
+    .about-hero,
+    .story-content,
+    .journey-content {
+        flex-direction: column;
+        display: flex;
+        gap: 28px;
+        align-items: center;
+    }
+
+    .hero-content,
+    .about-hero-image,
+    .journey-image,
+    .card-service,
+    .form-box,
+    .left-side {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .about-hero-text,
+    .about-actions,
+    .footer-container,
+    .story-highlights-about {
+        width: 100%;
+    }
+
+    .about-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .about-actions a {
+        width: 100%;
+        text-align: center;
+    }
+
+    .service-box {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .about-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        padding: 0 15px;
+        gap: 24px;
+    }
+
+    .footer-brand,
+    .footer-links,
+    .footer-contact {
+        width: 100%;
+    }
+
+    .footer-links {
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    .footer-links a {
+        display: inline-block;
+    }
+
+    .footer-bottom {
+        padding-top: 16px;
+        font-size: 0.95rem;
+    }
+
+    .contact {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+        padding: 40px 20px;
+    }
+
+    .form-box,
+    .left-side {
+        width: 100%;
+    }
+
+    form {
+        grid-template-columns: 1fr;
+    }
+
+    textarea {
+        grid-column: auto;
+    }
+}
+
+@media (max-width: 480px) {
     header {
         padding: 15px;
     }
@@ -1082,8 +1181,17 @@ form .submit-btn i {
         height: 32px;
     }
 
+    .nav-menu {
+        display: none;
+    }
+
+    .nav-buttons {
+        width: 100%;
+        justify-content: center;
+    }
+
     .hero-section {
-        padding: 40px 15px;
+        padding: 35px 16px;
     }
 
     .hero-primary {
@@ -1101,20 +1209,180 @@ form .submit-btn i {
         padding: 14px;
     }
 
-    .journey-figure {
-        max-width: 220px;
+    .journey-figure,
+    .about-hero-image,
+    .journey-image {
+        position: static;
+        max-width: 100%;
+        width: 100%;
+        margin: 25px auto 0;
     }
 
-    .services h2 {
-        font-size: 28px;
+    .services {
+        padding: 50px 6%;
     }
 
-    .card h3 {
-        font-size: 18px;
+    .service-box,
+    .gallery,
+    .about-stats {
+        grid-template-columns: 1fr;
+        padding: 0;
     }
 
-    .card p {
-        font-size: 14px;
+    .card-service {
+        width: 100%;
     }
 
+    .footer-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 24px;
+    }
+
+    .footer-brand,
+    .footer-links,
+    .footer-contact {
+        width: 100%;
+    }
+
+    .footer-links {
+        align-items: center;
+    }
+
+    .footer-links a {
+        display: inline-block;
+    }
+
+    .footer-bottom {
+        padding-top: 16px;
+        font-size: 0.9rem;
+    }
+
+    .form-box,
+    .left-side {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .contact {
+        padding: 30px 12px;
+    }
+
+    .hero-about,
+    .journey-content,
+    .about-hero,
+    .story-content,
+    .vision-card {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .about-actions {
+        gap: 12px;
+    }
+
+    .left-side h1 {
+        font-size: 32px;
+    }
+}
+
+@media (max-width:360px){
+
+    header{
+        padding:12px;
+    }
+
+    .nav-inner-section-border,
+    .brand-row,
+    .nav-menu,
+    .nav-buttons{
+        flex-direction:column;
+        align-items:center;
+        gap:12px;
+    }
+
+    .logo{
+        font-size:18px;
+    }
+
+    .hero-section{
+        padding:40px 15px;
+        min-height:auto;
+        text-align:center;
+    }
+
+    .hero-primary{
+        font-size:28px;
+        line-height:1.3;
+    }
+
+    .hero-secondary{
+        font-size:14px;
+    }
+
+    .hero-cta,
+    .login-btn{
+        width:100%;
+    }
+
+    .journey-figure{
+        position:static;
+        max-width:220px;
+        margin:25px auto 0;
+    }
+
+    .hero-about,
+    .journey-content,
+    .about-hero,
+    .story-content,
+    .vision-card,
+    .contact{
+        display:flex;
+        flex-direction:column;
+        gap:25px;
+        padding:20px 15px;
+    }
+
+    .service-box,
+    .gallery,
+    .about-stats{
+        grid-template-columns:1fr;
+        padding:0;
+    }
+
+    .card-service{
+        width:100%;
+    }
+
+    .card-container{
+        flex-direction:column;
+    }
+
+    .stat-box{
+        border-right:none;
+        border-bottom:1px solid #eee;
+    }
+
+    .footer-container{
+        grid-template-columns:1fr;
+        text-align:center;
+    }
+
+    .form-box,
+    .left-side{
+        width:100%;
+        padding:20px;
+    }
+
+    form{
+        grid-template-columns:1fr;
+    }
+
+    textarea{
+        grid-column:auto;
+    }
+
+    .left-side h1{
+        font-size:32px;
+    }
 }
