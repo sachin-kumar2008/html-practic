@@ -32,6 +32,13 @@
     }
 }
 
+.about-hero-card {
+    opacity: 0;
+    transform: translateX(-60px);
+    animation: slideRight 1s ease-out 0.2s both;
+    will-change: transform, opacity;
+}
+
 .about-hero-image {
     perspective: 1000px;
 }
@@ -60,4 +67,20 @@
     }
 }
 
+.about-stats:hover{
+    transform:translateY(-10px) scale(1.05);
+    transition:.4s;
+    box-shadow:0 0 30px rgba(247,183,51,.4);
+}
+
+@keyframes slideRight{
+    from{
+        opacity:0;
+        transform:translateX(-120px);
+    }
+    to{
+        opacity:1;
+        transform:translateX(0);
+    }
+}
 

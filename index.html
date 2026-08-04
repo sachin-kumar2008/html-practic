@@ -5,14 +5,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ShutterPro Landing</title>
+
     <link rel="stylesheet" href="css/main.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
-    </script>
-    
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 </head>
 
 <body>
+
     <header>
         <div class="navbar">
             <div class="nav-inner-section-border">
@@ -21,38 +22,54 @@
                         <span class="logo-mark">S</span>
                         <span class="logo-text">ShutterPro</span>
                     </a>
-
-                    <nav class="nav-menu">
+                    <!-- Hamburger Button -->
+                    <button class="menu-toggle" id="menu-toggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    <nav class="nav-menu" id="nav-menu">
                         <a href="index.html" class="active">Home</a>
                         <a href="about.html">About</a>
                         <a href="Service.html">Services</a>
                         <a href="gallery.html">Gallery</a>
                         <a href="contact.html">Contact</a>
                     </nav>
+
                 </div>
 
                 <div class="nav-buttons">
-                    <a class="login-btn" href="contact.html"><i class="fa-solid fa-camera"></i>Book a Shoot</a>
+                    <a class="login-btn" href="contact.html">
+                        <i class="fa-solid fa-camera"></i>
+                        Book a Shoot
+                    </a>
                 </div>
+
             </div>
         </div>
     </header>
 
     <section class="hero-section">
         <div class="hero-inner-section-border">
+
             <div class="hero-content">
                 <h1 class="hero-primary">Capturing Moments, Creating Memories</h1>
                 <div class="line-h"></div>
-                <p class="hero-secondary">Professional photography services to make your moments timeless.</p>
-                <a href="contact.html" class="hero-cta"><i class="fa-solid fa-camera"></i>Book a
-                    Shoot</a>
+
+                <p class="hero-secondary">
+                    Professional photography services to make your moments timeless.
+                </p>
+
+                <a href="contact.html" class="hero-cta">
+                    <i class="fa-solid fa-camera"></i>
+                    Book a Shoot
+                </a>
             </div>
+
             <div class="journey-figure">
-                <img src="image.png" alt="">
+                <img src="image.png" alt="Hero Image">
             </div>
+
         </div>
     </section>
-
 
     <section class="services">
 
@@ -62,13 +79,13 @@
         <div class="service-box">
 
             <div class="card">
-                <i class="fa-solid fa-user fa-color"></i>
+                <i class="fa-solid fa-user"></i>
                 <h3>Portrait Photography</h3>
                 <p>Beautiful portraits that tell your story.</p>
             </div>
 
             <div class="card">
-                <i class="fa-solid fa-bomb"></i>
+                <i class="fa-solid fa-mountain"></i>
                 <h3>Landscape Photography</h3>
                 <p>Stunning landscapes that take your breath away.</p>
             </div>
@@ -80,7 +97,7 @@
             </div>
 
             <div class="card">
-                <i class="fa-solid fa-suitcase"></i>
+                <i class="fa-solid fa-briefcase"></i>
                 <h3>Commercial Photography</h3>
                 <p>Professional photos for your business.</p>
             </div>
@@ -90,36 +107,43 @@
     </section>
 
     <footer class="site-footer">
+
         <div class="footer-container">
+
             <div class="footer-brand">
                 <a href="index.html" class="logo">
                     <span class="logo-mark">S</span>
                     <span class="logo-text">ShutterPro</span>
                 </a>
-                <p>Capturing life’s most beautiful moments with creativity, emotion, and timeless style.</p>
+
+                <p>
+                    Capturing life’s most beautiful moments with creativity,
+                    emotion, and timeless style.
+                </p>
             </div>
 
             <div class="footer-links">
                 <h3>Quick Links</h3>
+
                 <a href="index.html">Home</a>
                 <a href="about.html">About</a>
                 <a href="Service.html">Services</a>
                 <a href="gallery.html">Gallery</a>
+                <a href="contact.html">contact</a>
             </div>
+            <p><i class="fa-solid fa-phone"></i> +91 9258508368</p>
+            <p><i class="fa-solid fa-envelope"></i> imsachin0606@gmail.com</p>
+            <p><i class="fa-solid fa-location-dot"></i> Shamli, Uttar Pradesh</p>
+        </div>
 
-            <div class="footer-contact">
-                <h3>Contact</h3>
-                <p><i class="fa-solid fa-phone"></i> +91 9258508368</p>
-                <p><i class="fa-solid fa-envelope"></i> imsachin0606@gmail.com</p>
-                <p><i class="fa-solid fa-location-dot"></i> Shamli, Uttar Pradesh</p>
-            </div>
         </div>
 
         <div class="footer-bottom">
             <p>© 2026 ShutterPro. All rights reserved.</p>
         </div>
-    </footer>
 
+    </footer>
+    <script src="js/scripct.js"></script>
 </body>
 
 </html>
