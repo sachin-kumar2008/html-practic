@@ -1,5 +1,8 @@
 @import url("css/responsive.css");
 
+/* ===========================================================
+   Base Reset
+=========================================================== */
 * {
     margin: 0;
     padding: 0;
@@ -18,18 +21,19 @@ img {
     display: block;
 }
 
+/* ===========================================================
+   Header / Navbar
+=========================================================== */
 header {
     background: #020304;
     color: #ffffff;
     padding: 20px 24px;
-
 }
 
 .navbar {
     max-width: 1200px;
     margin: 0 auto;
-
-
+    padding: 15px;
 }
 
 .nav-inner-section-border {
@@ -67,6 +71,7 @@ header {
     font-weight: 800;
 }
 
+/* ----- Nav Links ----- */
 .nav-menu {
     display: flex;
     align-items: center;
@@ -74,15 +79,52 @@ header {
 }
 
 .nav-menu a {
+    position: relative;
     color: rgba(255, 255, 255, 0.85);
     text-decoration: none;
     font-size: 0.95rem;
+    padding-bottom: 4px;
 }
 
-.nav-menu a:hover {
+.nav-menu a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background: #c9de14;
+    transition: width 0.25s ease;
+}
+
+.nav-menu a:hover,
+.nav-menu a.active,
+.nav-menu a[aria-current="page"] {
     color: #ffffff;
 }
 
+.nav-menu a.active {
+    font-weight: 700;
+}
+
+.nav-menu a:hover::after,
+.nav-menu a.active::after,
+.nav-menu a[aria-current="page"]::after {
+    width: 100%;
+}
+
+/* Mobile dropdown state (toggled via JS by menu-toggle button) */
+.nav-menu.show {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    background: #020304;
+    padding: 16px 0;
+    gap: 16px;
+}
+
+/* ----- Buttons ----- */
 .nav-buttons {
     display: flex;
     align-items: center;
@@ -116,32 +158,33 @@ header {
     background: #ffffff;
 }
 
-.hero-secondary {
-    max-width: 600px;
-    margin: 24px 0 32px;
-    line-height: 1.8;
-    font-size: 1rem;
-    color: rgba(255, 255, 255, 0.9);
+.hero-cta.secondary {
+    background: #fff;
+    color: #111;
+    border: 1px solid #ddd;
 }
 
-.hero-primary {
-    color: #f0e9d6;
-    font-size: clamp(40px, 5vw, 58px);
-    line-height: 1.06;
-    font-weight: 500;
-    letter-spacing: -.01em;
+/* ----- Avatar / Profile Icon ----- */
+.avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
 }
 
-.line-h {
-    width: 60px;
-    height: 3px;
-    background: #9e7f18;
-    margin: 20px 0 20px;
-    margin-left: 8px;
-
+.avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
-
+/* ===========================================================
+   Hero Section (Home)
+=========================================================== */
 .hero-section {
     position: relative;
     background-image: url('image3.png');
@@ -153,7 +196,6 @@ header {
     min-height: 500px;
 }
 
-
 .hero-inner-section-border {
     max-width: 1200px;
     margin: 0 auto;
@@ -164,21 +206,46 @@ header {
     z-index: 1;
 }
 
+.hero-primary {
+    color: #f0e9d6;
+    font-size: clamp(40px, 5vw, 58px);
+    line-height: 1.06;
+    font-weight: 500;
+    letter-spacing: -0.01em;
+}
+
+.hero-secondary {
+    max-width: 600px;
+    margin: 24px 0 32px;
+    line-height: 1.8;
+    font-size: 1rem;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.line-h {
+    width: 60px;
+    height: 3px;
+    background: #9e7f18;
+    margin: 20px 0 20px;
+    margin-left: 8px;
+}
+
 .journey-figure {
     max-width: 460px;
     position: absolute;
     right: 0;
     bottom: 0;
-
 }
 
 .journey-figure img {
     width: 100%;
-
     border-radius: 24px;
     box-shadow: 0 24px 60px rgba(0, 0, 0, 0.28);
 }
 
+/* ===========================================================
+   Services (Home section)
+=========================================================== */
 .services {
     width: 100%;
     padding: 65px 8%;
@@ -228,8 +295,9 @@ header {
     line-height: 1.8;
 }
 
-/* hero-about */
-
+/* ===========================================================
+   About Page — Hero
+=========================================================== */
 .hero-about {
     display: flex;
     justify-content: space-between;
@@ -238,10 +306,6 @@ header {
     margin: 80px auto;
     padding: 0 20px;
     gap: 60px;
-}
-
-.hero-content {
-    flex: 1;
 }
 
 .journey-figure-about {
@@ -287,8 +351,7 @@ header {
     border-radius: 999px;
 }
 
-/* card section */
-
+/* ----- Stats Card Section ----- */
 .card-section {
     display: flex;
     justify-content: center;
@@ -300,7 +363,6 @@ header {
     background: #fff;
     border-radius: 12px;
     box-shadow: 0 4px 15px rgba(0, 0, 0, .08);
-
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -317,22 +379,21 @@ header {
     border-right: none;
 }
 
+/* ----- Journey ----- */
 .journey {
     padding: 60px 20px;
 }
 
 .journey-content {
-    max-width: 1100px;
+    max-width: 1200px;
     margin: auto;
     background: #fff;
     border-radius: 12px;
     padding: 40px;
-
     display: flex;
     justify-content: space-between;
     align-items: center;
     gap: 60px;
-
     box-shadow: 0 5px 15px rgba(0, 0, 0, .08);
 }
 
@@ -364,66 +425,7 @@ header {
     object-fit: cover;
 }
 
-/* Footer */
-.site-footer {
-    background: #050608;
-    color: #f7f9fd;
-    padding: 60px 24px 24px;
-}
-
-.footer-container {
-    max-width: 1200px;
-    margin: 0 auto;
-    display: grid;
-    grid-template-columns: 1.4fr 1fr 1fr;
-    gap: 32px;
-}
-
-.footer-brand p,
-.footer-links a,
-.footer-contact p {
-    color: #c8c8c8;
-    line-height: 1.8;
-}
-
-.footer-links h3,
-.footer-contact h3 {
-    color: #ffffff;
-    margin-bottom: 12px;
-    font-size: 18px;
-}
-
-.footer-links {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-}
-
-.footer-links a {
-    text-decoration: none;
-}
-
-.footer-links a:hover {
-    color: #c9de14;
-}
-
-.footer-contact p {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    margin-bottom: 8px;
-}
-
-.footer-bottom {
-    max-width: 1200px;
-    margin: 30px auto 0;
-    padding-top: 18px;
-    border-top: 1px solid rgba(255, 255, 255, 0.15);
-    text-align: center;
-    color: #aaa;
-    font-size: 0.95rem;
-
-}
+/* ----- About Hero (grid variant) ----- */
 .about-hero {
     max-width: 1200px;
     margin: 70px auto 50px;
@@ -461,12 +463,6 @@ header {
     gap: 12px;
 }
 
-.hero-cta.secondary {
-    background: #fff;
-    color: #111;
-    border: 1px solid #ddd;
-}
-
 .about-hero-image img {
     width: 100%;
     height: 420px;
@@ -474,6 +470,7 @@ header {
     border-radius: 20px;
 }
 
+/* ----- About Stats ----- */
 .about-stats {
     max-width: 1200px;
     margin: 0 auto 60px;
@@ -500,6 +497,7 @@ header {
     color: #666;
 }
 
+/* ----- About Story ----- */
 .about-story {
     max-width: 1200px;
     margin: 0 auto 60px;
@@ -558,6 +556,7 @@ header {
     line-height: 1.7;
 }
 
+/* ----- About Vision ----- */
 .about-vision {
     max-width: 1200px;
     margin: 0 auto 80px;
@@ -580,15 +579,14 @@ header {
     margin-top: 6px;
 }
 
-
-/* Service-section */
-
+/* ===========================================================
+   Service Page
+=========================================================== */
 .service-inner-section {
-    max-width: 1400px;
+    max-width: 1200px;
     margin: 0 auto;
     background: #111;
     color: #fff;
-
 }
 
 .service-content {
@@ -607,7 +605,6 @@ header {
 }
 
 .service-h {
-
     padding: 30px 0;
 }
 
@@ -616,9 +613,12 @@ header {
     margin-bottom: 10px;
 }
 
-.service-box {
+/* Renamed from a duplicate ".service-box" to avoid clashing with the
+   flex-based ".service-box" used in the home "Services" section.
+   Update this page's HTML to use class="service-grid" instead of "service-box". */
+.service-grid {
     max-width: 1200px;
-    margin:  auto;
+    margin: auto;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 40px;
@@ -632,11 +632,6 @@ header {
     overflow: hidden;
     box-shadow: 0 15px 35px rgba(0, 0, 0, .3);
     height: 400px;
-
-
-
-
-
 }
 
 .image-box {
@@ -654,16 +649,13 @@ header {
     position: absolute;
     bottom: -22px;
     left: 18px;
-
     width: 40px;
     height: 40px;
     background: #111;
     border-radius: 14px;
-
     display: flex;
     justify-content: center;
     align-items: center;
-
     border: 4px solid #fff;
 }
 
@@ -699,7 +691,9 @@ header {
     transition: .3s;
 }
 
-/* gallery section */
+/* ===========================================================
+   Gallery Page
+=========================================================== */
 .gallery-title {
     text-align: center;
     margin: 50px 0 30px;
@@ -717,16 +711,12 @@ header {
 
 .gallery {
     width: 95%;
-    max-width: 1300px;
+    max-width: 1200px;
     margin: auto;
-
     display: grid;
-
     grid-template-columns: repeat(4, 1fr);
-
     grid-auto-rows: 220px;
     gap: 20px;
-
 }
 
 .gallery-item {
@@ -746,156 +736,59 @@ header {
     transform: scale(1.1);
 }
 
-/* footer section */
-
-
-header {
-    background: #020304;
-    color: #ffffff;
-    padding: 20px 24px;
-
-}
-
-.navbar {
-    max-width: 1200px;
-    margin: 0 auto;
-
-
-}
-
-.nav-inner-section-border {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 24px;
-}
-
-.brand-row {
-    display: flex;
-    align-items: center;
-    gap: 32px;
-}
-
-.logo {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    text-decoration: none;
-    color: #ffffff;
-    font-weight: 700;
-    font-size: 1.2rem;
-}
-
-.logo-mark {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 36px;
-    height: 36px;
-    background: #c2bfb9;
-    color: #05040a;
-    border-radius: 10px;
-    font-weight: 800;
-}
-
-.nav-menu {
-    display: flex;
-    align-items: center;
-    gap: 24px;
-}
-
-.nav-menu a {
-    color: rgba(255, 255, 255, 0.85);
-    text-decoration: none;
-    font-size: 0.95rem;
-}
-
-.nav-menu a:hover {
-    color: #ffffff;
-}
-
-.nav-buttons {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-}
-
-.login-btn,
-.hero-cta {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    padding: 12px 22px;
-    border-radius: 999px;
-    background: #c9de14;
-    color: #050608;
-    text-decoration: none;
-    font-weight: 600;
-    transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
-}
-
+/* ===========================================================
+   Contact Page
+=========================================================== */
 .contact {
-
     height: calc(100vh - 80px);
-
     background:
         linear-gradient(rgba(0, 0, 0, .55), rgba(0, 0, 0, .55)),
         url("reinhart-julian-WxM465oM4j4-unsplash.jpg");
-
     background-size: cover;
     background-position: center;
-
     display: flex;
     justify-content: space-between;
     align-items: center;
-
     padding: 80px;
 }
 
-
 .left-side {
-
     width: 28%;
     color: white;
 }
 
 .left-side h1 {
-
     font-size: 55px;
     margin-bottom: 15px;
 }
 
-.line {
-
+/* Scoped to the contact page so it doesn't clash with the services ".line" */
+.contact .line {
     width: 70px;
     height: 4px;
     background: #f6b93b;
     margin-bottom: 25px;
 }
 
-.left p {
-
+.left-side p {
     color: #ccc;
     line-height: 28px;
     margin-bottom: 50px;
 }
 
 .info-footer {
-
     display: flex;
     gap: 18px;
     margin-bottom: 30px;
 }
 
 .info-footer i {
-
     color: #f6b93b;
     font-size: 20px;
     margin-top: 4px;
 }
 
 .info-footer h3 {
-
     margin-bottom: 8px;
 }
 
@@ -904,8 +797,6 @@ header {
     color: #ddd;
     line-height: 25px;
 }
-
-
 
 .form-box {
     width: 55%;
@@ -917,37 +808,27 @@ header {
 }
 
 .form-box h2 {
-
     margin-bottom: 0px;
     font-size: 24px;
 }
 
 form {
-
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-
     gap: 20px;
 }
 
 input,
 textarea {
-
     padding: 18px;
-
     border: 1px solid #ddd;
-
     border-radius: 6px;
-
     outline: none;
 }
 
 textarea {
-
     grid-column: 1/3;
-
     height: 80px;
-
     resize: none;
 }
 
@@ -966,51 +847,79 @@ form .submit-btn {
     border: none;
     padding: 12px 20px;
     border-radius: 50px;
-
 }
-
-
-
 
 form .submit-btn i {
     margin-left: 0;
 }
 
-
-.nav-menu a {
-    position: relative;
-    padding-bottom: 4px;
+/* ===========================================================
+   Footer
+=========================================================== */
+.site-footer {
+    background: #050608;
+    color: #f7f9fd;
+    padding: 60px 24px 24px;
 }
 
-.nav-menu a::after {
-    content: "";
-    position: absolute;
-    left: 0;
-    bottom: 0;
-    width: 0;
-    height: 2px;
-    background: #c9de14;
-    transition: width 0.25s ease;
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: 32px;
 }
 
-.nav-menu a:hover,
-.nav-menu a.active,
-.nav-menu a[aria-current="page"] {
+.footer-brand p,
+.footer-links a,
+.footer-contact p {
+    color: #c8c8c8;
+    line-height: 1.8;
+}
+
+.footer-links h3,
+.footer-contact h3 {
     color: #ffffff;
+    margin-bottom: 12px;
+    font-size: 18px;
 }
 
-.nav-menu a.active {
-    color: #ffffff important;
-    font-weight: 700;
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
 }
 
-.nav-menu a:hover::after,
-.nav-menu a.active::after,
-.nav-menu a[aria-current="page"]::after {
-    width: 100%;
+.footer-links a {
+    text-decoration: none;
 }
+
+.footer-links a:hover {
+    color: #c9de14;
+}
+
+.footer-contact p {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.footer-bottom {
+    max-width: 1200px;
+    margin: 30px auto 0;
+    padding-top: 18px;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    text-align: center;
+    color: #aaa;
+    font-size: 0.95rem;
+}
+
+/* ===========================================================
+   Responsive Breakpoints
+=========================================================== */
 @media (max-width: 1024px) {
-    .service-box {
+    .service-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 24px;
         padding: 0 20px;
@@ -1050,6 +959,7 @@ form .submit-btn i {
 }
 
 @media (max-width: 768px) {
+
     .nav-inner-section-border,
     .brand-row,
     .nav-buttons {
@@ -1108,7 +1018,7 @@ form .submit-btn i {
         text-align: center;
     }
 
-    .service-box {
+    .service-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
@@ -1223,6 +1133,7 @@ form .submit-btn i {
     }
 
     .service-box,
+    .service-grid,
     .gallery,
     .about-stats {
         grid-template-columns: 1fr;
@@ -1286,49 +1197,48 @@ form .submit-btn i {
     }
 }
 
-@media (max-width:360px){
-
-    header{
-        padding:12px;
+@media (max-width: 360px) {
+    header {
+        padding: 12px;
     }
 
     .nav-inner-section-border,
     .brand-row,
     .nav-menu,
-    .nav-buttons{
-        flex-direction:column;
-        align-items:center;
-        gap:12px;
+    .nav-buttons {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
     }
 
-    .logo{
-        font-size:18px;
+    .logo {
+        font-size: 18px;
     }
 
-    .hero-section{
-        padding:40px 15px;
-        min-height:auto;
-        text-align:center;
+    .hero-section {
+        padding: 40px 15px;
+        min-height: auto;
+        text-align: center;
     }
 
-    .hero-primary{
-        font-size:28px;
-        line-height:1.3;
+    .hero-primary {
+        font-size: 28px;
+        line-height: 1.3;
     }
 
-    .hero-secondary{
-        font-size:14px;
+    .hero-secondary {
+        font-size: 14px;
     }
 
     .hero-cta,
-    .login-btn{
-        width:100%;
+    .login-btn {
+        width: 100%;
     }
 
-    .journey-figure{
-        position:static;
-        max-width:220px;
-        margin:25px auto 0;
+    .journey-figure {
+        position: static;
+        max-width: 220px;
+        margin: 25px auto 0;
     }
 
     .hero-about,
@@ -1336,53 +1246,54 @@ form .submit-btn i {
     .about-hero,
     .story-content,
     .vision-card,
-    .contact{
-        display:flex;
-        flex-direction:column;
-        gap:25px;
-        padding:20px 15px;
+    .contact {
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+        padding: 20px 15px;
     }
 
     .service-box,
+    .service-grid,
     .gallery,
-    .about-stats{
-        grid-template-columns:1fr;
-        padding:0;
+    .about-stats {
+        grid-template-columns: 1fr;
+        padding: 0;
     }
 
-    .card-service{
-        width:100%;
+    .card-service {
+        width: 100%;
     }
 
-    .card-container{
-        flex-direction:column;
+    .card-container {
+        flex-direction: column;
     }
 
-    .stat-box{
-        border-right:none;
-        border-bottom:1px solid #eee;
+    .stat-box {
+        border-right: none;
+        border-bottom: 1px solid #eee;
     }
 
-    .footer-container{
-        grid-template-columns:1fr;
-        text-align:center;
+    .footer-container {
+        grid-template-columns: 1fr;
+        text-align: center;
     }
 
     .form-box,
-    .left-side{
-        width:100%;
-        padding:20px;
+    .left-side {
+        width: 100%;
+        padding: 20px;
     }
 
-    form{
-        grid-template-columns:1fr;
+    form {
+        grid-template-columns: 1fr;
     }
 
-    textarea{
-        grid-column:auto;
+    textarea {
+        grid-column: auto;
     }
 
-    .left-side h1{
-        font-size:32px;
+    .left-side h1 {
+        font-size: 32px;
     }
 }

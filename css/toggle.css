@@ -1,0 +1,178 @@
+
+
+/* ===== Base Dark Mode ===== */
+body.dark-mode {
+    background-color: #0d0d0d;
+    color: #eaeaea;
+}
+
+body.dark-mode * {
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+/* ===== Navbar ===== */
+body.dark-mode .navbar,
+body.dark-mode .nav-inner-section-border {
+    background-color: #131313;
+    border-color: #262626;
+}
+
+body.dark-mode .logo-text {
+    color: #eaeaea;
+}
+
+body.dark-mode .nav-menu a {
+    color: #cfcfcf;
+}
+
+body.dark-mode .nav-menu a.active,
+body.dark-mode .nav-menu a:hover {
+    color: #ffffff;
+}
+
+body.dark-mode .login-btn {
+    background-color: #1e1e1e;
+    color: #ffffff;
+}
+
+/* Theme toggle button itself */
+body.dark-mode .theme-toggle {
+    background: #1e1e1e;
+    color: #ffffff;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+body.dark-mode .theme-toggle:hover {
+    background: #2a2a2a;
+}
+
+/* ===== About Hero ===== */
+body.dark-mode .about-hero-card {
+    background-color: #161616;
+}
+
+body.dark-mode .about-hero-title {
+    color: #b8b8b8;
+}
+
+body.dark-mode .about-hero-description {
+    color: #cfcfcf;
+}
+
+body.dark-mode .hero-cta {
+    background-color: #ffffff;
+    color: #111111;
+}
+
+body.dark-mode .hero-cta.secondary {
+    background-color: transparent;
+    color: #ffffff;
+    border: 1px solid #3a3a3a;
+}
+
+/* ===== Stats ===== */
+body.dark-mode .stats-card {
+    background-color: #161616;
+    border: 1px solid #262626;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+body.dark-mode .stats-card h3 {
+    color: #ffffff;
+}
+
+body.dark-mode .stats-card p {
+    color: #b0b0b0;
+}
+
+/* ===== Story Section ===== */
+body.dark-mode .about-story {
+    background-color: #0d0d0d;
+}
+
+body.dark-mode .story-box h2 {
+    color: #ffffff;
+}
+
+body.dark-mode .story-box p {
+    color: #c2c2c2;
+}
+
+body.dark-mode .highlight-card-about {
+    background-color: #161616;
+    border: 1px solid #262626;
+}
+
+body.dark-mode .highlight-card-about h3 {
+    color: #ffffff;
+}
+
+body.dark-mode .highlight-card-about p {
+    color: #b0b0b0;
+}
+
+/* ===== Vision Section ===== */
+body.dark-mode .vision-card {
+    background-color: #171616;
+    border: 1px solid #262626;
+}
+
+body.dark-mode .vision-card h2 {
+    color: #ffffff;
+}
+
+/* ===== Footer ===== */
+body.dark-mode .site-footer {
+    background-color: #1c1c1c;
+    border-top: 1px solid #262626;
+}
+
+body.dark-mode .footer-brand p,
+body.dark-mode .footer-contact p {
+    color: #b0b0b0;
+}
+
+body.dark-mode .footer-links a {
+    color: #cfcfcf;
+}
+
+body.dark-mode .footer-links a:hover {
+    color: #ffffff;
+}
+
+body.dark-mode .footer-bottom {
+    color: #888888;
+    border-top: 1px solid #262626;
+}
+
+/* ===== Images (slightly dim for dark bg comfort) ===== */
+body.dark-mode .about-hero-image img {
+    filter: brightness(0.85) contrast(1.05);
+}
+
+/* Theme toggle — not fixed; placed in normal document flow so each page can position it as needed */
+.theme-toggle {
+    position: static; /* not fixed to viewport */
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: transform 0.12s ease, background 0.18s ease;
+    margin: 8px; /* small default spacing — adjust in page-specific CSS or HTML */
+}
+@media (max-width: 480px) {
+    .theme-toggle {
+        width: 36px;
+        height: 36px;
+        margin: 6px;
+    }
+}
+.theme-toggle.left {
+    float: left;
+    margin-left: 12px;
+}
+
+   

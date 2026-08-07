@@ -5,3 +5,54 @@
 @import url("utilities.css");
 @import url("animations.css");
 @import url("responsive.css");
+@import url("toggle.css");
+
+.theme-toggle {
+    -webkit-appearance: none;
+    appearance: none;
+    border: 0;
+    background: #ffffff;
+    color: #111111;
+    padding: 8px 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 18px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+    transition: transform .12s ease, background .12s ease, color .12s ease;
+}
+
+.theme-toggle:hover {
+    transform: translateY(-2px);
+}
+
+.theme-toggle:active {
+    transform: translateY(0);
+}
+
+/* Small-screen placement so toggle doesn't push layout */
+@media (max-width: 720px) {
+    .theme-toggle {
+        position: absolute;
+        right: 16px;
+        top: 16px;
+        z-index: 40;
+    }
+}
+
+/* Ensure toggle doesn't overlap other header elements on wide screens */
+.nav-inner-section-border {
+    position: relative;
+}
+
+/* Make the button visually smaller on very small screens */
+@media (max-width: 420px) {
+    .theme-toggle {
+        padding: 6px 8px;
+        font-size: 16px;
+        border-radius: 8px;
+    }
+}

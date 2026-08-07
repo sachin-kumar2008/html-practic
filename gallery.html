@@ -5,12 +5,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Content Landing</title>
-     <link rel="stylesheet" href="css/main.css">
+    <link id="theme-style" rel="stylesheet" href="css/main.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
 </head>
 
 <body>
-     <header>
+<body>
+    <header>
         <div class="navbar">
             <div class="nav-inner-section-border">
                 <div class="brand-row">
@@ -18,91 +19,72 @@
                         <span class="logo-mark">S</span>
                         <span class="logo-text">ShutterPro</span>
                     </a>
-                     <button class="menu-toggle" id="menu-toggle">
+                    <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="nav-menu" aria-expanded="false" aria-label="Toggle navigation menu">
                         <i class="fas fa-bars"></i>
                     </button>
-
-                    <nav class="nav-menu">
+                    <nav class="nav-menu" id="nav-menu">
                         <a href="index.html">Home</a>
-                        <a href="about.html">About</a>
+                        <a href="about.html" class="active">About</a>
                         <a href="Service.html">Services</a>
-                        <a href="gallery.html" class="active">Gallery</a>
+                        <a href="gallery.html">Gallery</a>
                         <a href="contact.html">Contact</a>
                     </nav>
                 </div>
-
                 <div class="nav-buttons">
                     <a class="login-btn" href="contact.html"><i class="fa-solid fa-camera"></i>Book a Shoot</a>
+                    <button class="theme-toggle" id="themeToggleBtn" aria-label="Toggle dark mode">🌙</button>
                 </div>
             </div>
         </div>
     </header>
-
-
     <div class="gallery-title">
         <h1>GALLERY</h1>
         <p>Explore our diverse portfolio of photography, showcasing the beauty and emotion
             captured through our lens.<br> From portraits to landscapes, each image tells a unique story.</p>
     </div>
-
     <section class="gallery">
-
         <div class="gallery-item">
             <img src="tanya-barrow-aSBrBCxelY8-unsplash.jpg" alt="">
         </div>
-
         <div class="gallery-item portrait">
             <img src="vaclav-pechar-oc9C1bAn-Uc-unsplash.jpg" alt="">
         </div>
-
         <div class="gallery-item">
             <img src="sandisk-xye1Ad35lKQ-unsplash.jpg" alt="">
         </div>
-
         <div class="gallery-item">
             <img src="reinhart-julian-WxM465oM4j4-unsplash.jpg" alt="">
         </div>
-
         <div class="gallery-item ">
             <img src="onur-kurt-VWHp6C1bVJo-unsplash.jpg" alt="">
         </div>
-
         <div class="gallery-item">
             <img src="onur-kurt-VWHp6C1bVJo-unsplash.jpg" alt="">
         </div>
-
         <div class="gallery-item">
             <img src="marcin-sajur-ExdEdf_NJ0k-unsplash.jpg" alt="">
         </div>
-
         <div class="gallery-item">
             <img src="kristaps-ungurs-bVy49uEJbpw-unsplash.jpg" alt="">
         </div>
-
         <div class="gallery-item">
             <img src="microsoft-copilot-hkKRe01teO4-unsplash.jpg" alt="">
         </div>
-
         <div class="gallery-item">
             <img src="anastase-maragos-YQFEAubiJ_o-unsplash.jpg" alt="">
         </div>
-
         <div class="gallery-item">
             <img src="reinhart-julian-WxM465oM4j4-unsplash.jpg" alt="">
         </div>
-
         <div class="gallery-item">
             <img src="kristaps-ungurs-bVy49uEJbpw-unsplash.jpg" alt="">
         </div>
-
         <div class="gallery-item">
             <img src="ozgur-avsar-J6jr5aKASVo-unsplash.jpg" alt="">
         </div>
-
         <div class="gallery-item">
             <img src="barney-goodman-C4HudM9JXBk-unsplash.jpg" alt="">
         </div>
-
         <div class="gallery-item">
             <img src="anastase-maragos-YQFEAubiJ_o-unsplash.jpg" alt="">
         </div>
@@ -116,7 +98,6 @@
                 </a>
                 <p>Capturing life’s most beautiful moments with creativity, emotion, and timeless style.</p>
             </div>
-
             <div class="footer-links">
                 <h3>Quick Links</h3>
                 <a href="index.html">Home</a>
@@ -125,19 +106,17 @@
                 <a href="gallery.html">Gallery</a>
                 <a href="contact.html">contact</a>
             </div>
-
             <div class="footer-contact">
                 <p><i class="fa-solid fa-phone"></i> +91 9258508368</p>
                 <p><i class="fa-solid fa-envelope"></i> imsachin0606@gmail.com</p>
                 <p><i class="fa-solid fa-location-dot"></i> Shamli, Uttar Pradesh</p>
             </div>
         </div>
-
         <div class="footer-bottom">
             <p>© 2026 ShutterPro. All rights reserved.</p>
         </div>
     </footer>
-    <script src="js/scripct.js"></script>
+    <script src="scripct.js"></script>
 </body>
 
 </html>

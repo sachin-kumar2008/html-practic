@@ -39,6 +39,71 @@
     }
 }
 
+@media (max-width: 1024px) {
+    .nav-inner-section-border {
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+
+    .brand-row {
+        width: 100%;
+        justify-content: space-between;
+        flex-wrap: wrap;
+    }
+
+    .nav-buttons {
+        width: 100%;
+        justify-content: space-between;
+        margin-top: 6px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-menu {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 72px;
+        left: 0;
+        width: 100%;
+        background: rgba(5, 6, 8, 0.97);
+        padding: 20px;
+        gap: 14px;
+        border-radius: 14px;
+        z-index: 1000;
+        box-shadow: 0 16px 40px rgba(0, 0, 0, 0.25);
+    }
+
+    .nav-menu.active {
+        display: flex;
+    }
+
+    .nav-menu a {
+        width: 100%;
+        text-align: center;
+        padding: 8px 0;
+    }
+
+    .hero-inner-section-border,
+    .about-hero,
+    .story-content,
+    .journey-content {
+        flex-direction: column;
+        display: flex;
+        gap: 24px;
+        align-items: center;
+    }
+
+    .journey-figure {
+        position: static;
+        max-width: 460px;
+        width: 100%;
+        margin: 20px auto 0;
+    }
+}
+
 @media (max-width: 768px) {
     .nav-inner-section-border,
     .brand-row,
