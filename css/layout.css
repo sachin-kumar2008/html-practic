@@ -228,9 +228,7 @@ header {
     color: #bdbdbd;
     line-height: 1.8;
 }
-
 /* hero-about */
-
 .hero-about {
     display: flex;
     justify-content: space-between;

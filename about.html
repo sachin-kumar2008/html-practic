@@ -11,134 +11,141 @@
 </head>
 
 <body>
-    <header>
-        <div class="navbar">
-            <div class="nav-inner-section-border">
-                <div class="brand-row">
+    <div class="page-loader" id="page-loader" aria-live="polite" aria-label="Loading page">
+        <div class="loader-ring"></div>
+        <p>Loading ShutterPro...</p>
+    </div>
+
+    <div class="page-content">
+        <header>
+            <div class="navbar">
+                <div class="nav-inner-section-border">
+                    <div class="brand-row">
+                        <a href="index.html" class="logo">
+                            <span class="logo-mark">S</span>
+                            <span class="logo-text">ShutterPro</span>
+                        </a>
+                        <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="nav-menu" aria-expanded="false" aria-label="Toggle navigation menu">
+                            <i class="fas fa-bars"></i>
+                        </button>
+                        <nav class="nav-menu" id="nav-menu">
+                            <a href="index.html">Home</a>
+                            <a href="about.html" class="active">About</a>
+                            <a href="Service.html">Services</a>
+                            <a href="gallery.html">Gallery</a>
+                            <a href="contact.html">Contact</a>
+                        </nav>
+                    </div>
+                    <div class="nav-buttons">
+                        <a class="login-btn" href="contact.html"><i class="fa-solid fa-camera"></i>Book a Shoot</a>
+                        <button class="theme-toggle" id="themeToggleBtn" aria-label="Toggle dark mode">🌙</button>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <section class="about-hero">
+            <div class="about-hero-text about-hero-card">
+                <p class="about-hero-title">ABOUT SHUTTERPRO</p>
+                <h1>We turn everyday moments into timeless memories.</h1>
+                <p class="about-hero-description">
+                    ShutterPro is a creative photography studio built on passion, detail, and storytelling.
+                    We capture weddings, portraits, travel, and lifestyle moments with a warm and cinematic style.
+                </p>
+                <div class="about-actions">
+                    <a href="footer.html" class="hero-cta"><i class="fa-solid fa-camera"></i>Book a Shoot</a>
+                    <a href="gallery.html" class="hero-cta secondary"><i class="fa-solid fa-images"></i>View Gallery</a>
+                </div>
+            </div>
+            <div class="about-hero-image">
+                <img src="anastase-maragos-YQFEAubiJ_o-unsplash.jpg" alt="Photographer capturing a moment">
+            </div>
+        </section>
+        <section class="about-stats">
+            <div class="stats-card">
+                <h3>7+</h3>
+                <p>Years of Experience</p>
+            </div>
+            <div class="stats-card">
+                <h3>500+</h3>
+                <p>Projects Completed</p>
+            </div>
+            <div class="stats-card">
+                <h3>300+</h3>
+                <p>Happy Clients</p>
+            </div>
+            <div class="stats-card">
+                <h3>15+</h3>
+                <p>Awards Won</p>
+            </div>
+        </section>
+        <section class="about-story">
+            <div class="story-content">
+                <div class="story-box">
+                    <p class="about-hero-title">OUR STORY</p>
+                    <h2>Photography with heart and purpose</h2>
+                    <p>
+                        We started with a simple idea: every person deserves photos that feel personal, honest, and
+                        beautiful.
+                        Over the years, that vision grew into a full studio experience focused on creativity and comfort.
+                    </p>
+                    <p>
+                        From intimate portraits to vibrant events, our work is shaped by trust, timing, and the little
+                        details that make a moment unforgettable.
+                    </p>
+                </div>
+                <div class="story-highlights-about">
+                    <div class="highlight-card-about">
+                        <h3><i class="fa-solid fa-heart"></i> Emotion First</h3>
+                        <p>We focus on real feelings and natural expressions.</p>
+                    </div>
+                    <div class="highlight-card-about">
+                        <h3><i class="fa-solid fa-camera"></i> Premium Quality</h3>
+                        <p>Modern gear and attention to lighting make every frame shine.</p>
+                    </div>
+                    <div class="highlight-card-about">
+                        <h3><i class="fa-solid fa-star"></i> Client Care</h3>
+                        <p>We guide you from planning to final delivery with ease.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="about-vision">
+            <div class="vision-card">
+                <div>
+                    <p class="about-hero-title">OUR VISION</p>
+                    <h2>Creating visual stories that feel timeless.</h2>
+                </div>
+                <a href="gallery.html" class="hero-cta secondary"><i class="fa-solid fa-arrow-right"></i>Explore More</a>
+            </div>
+        </section>
+        <footer class="site-footer">
+            <div class="footer-container">
+                <div class="footer-brand">
                     <a href="index.html" class="logo">
                         <span class="logo-mark">S</span>
                         <span class="logo-text">ShutterPro</span>
                     </a>
-                    <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="nav-menu" aria-expanded="false" aria-label="Toggle navigation menu">
-                        <i class="fas fa-bars"></i>
-                    </button>
-                    <nav class="nav-menu" id="nav-menu">
-                        <a href="index.html">Home</a>
-                        <a href="about.html" class="active">About</a>
-                        <a href="Service.html">Services</a>
-                        <a href="gallery.html">Gallery</a>
-                        <a href="contact.html">Contact</a>
-                    </nav>
+                    <p>Capturing life’s most beautiful moments with creativity, emotion, and timeless style.</p>
                 </div>
-                <div class="nav-buttons">
-                    <a class="login-btn" href="contact.html"><i class="fa-solid fa-camera"></i>Book a Shoot</a>
-                    <button class="theme-toggle" id="themeToggleBtn" aria-label="Toggle dark mode">🌙</button>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="Service.html">Services</a>
+                    <a href="gallery.html">Gallery</a>
+                    <a href="contact.html">contact</a>
                 </div>
-            </div>
-        </div>
-    </header>
-    <section class="about-hero">
-        <div class="about-hero-text about-hero-card">
-            <p class="about-hero-title">ABOUT SHUTTERPRO</p>
-            <h1>We turn everyday moments into timeless memories.</h1>
-            <p class="about-hero-description">
-                ShutterPro is a creative photography studio built on passion, detail, and storytelling.
-                We capture weddings, portraits, travel, and lifestyle moments with a warm and cinematic style.
-            </p>
-            <div class="about-actions">
-                <a href="footer.html" class="hero-cta"><i class="fa-solid fa-camera"></i>Book a Shoot</a>
-                <a href="gallery.html" class="hero-cta secondary"><i class="fa-solid fa-images"></i>View Gallery</a>
-            </div>
-        </div>
-        <div class="about-hero-image">
-            <img src="anastase-maragos-YQFEAubiJ_o-unsplash.jpg" alt="Photographer capturing a moment">
-        </div>
-    </section>
-    <section class="about-stats">
-        <div class="stats-card">
-            <h3>7+</h3>
-            <p>Years of Experience</p>
-        </div>
-        <div class="stats-card">
-            <h3>500+</h3>
-            <p>Projects Completed</p>
-        </div>
-        <div class="stats-card">
-            <h3>300+</h3>
-            <p>Happy Clients</p>
-        </div>
-        <div class="stats-card">
-            <h3>15+</h3>
-            <p>Awards Won</p>
-        </div>
-    </section>
-    <section class="about-story">
-        <div class="story-content">
-            <div class="story-box">
-                <p class="about-hero-title">OUR STORY</p>
-                <h2>Photography with heart and purpose</h2>
-                <p>
-                    We started with a simple idea: every person deserves photos that feel personal, honest, and
-                    beautiful.
-                    Over the years, that vision grew into a full studio experience focused on creativity and comfort.
-                </p>
-                <p>
-                    From intimate portraits to vibrant events, our work is shaped by trust, timing, and the little
-                    details that make a moment unforgettable.
-                </p>
-            </div>
-            <div class="story-highlights-about">
-                <div class="highlight-card-about">
-                    <h3><i class="fa-solid fa-heart"></i> Emotion First</h3>
-                    <p>We focus on real feelings and natural expressions.</p>
-                </div>
-                <div class="highlight-card-about">
-                    <h3><i class="fa-solid fa-camera"></i> Premium Quality</h3>
-                    <p>Modern gear and attention to lighting make every frame shine.</p>
-                </div>
-                <div class="highlight-card-about">
-                    <h3><i class="fa-solid fa-star"></i> Client Care</h3>
-                    <p>We guide you from planning to final delivery with ease.</p>
+                <div class="footer-contact">
+                    <p><i class="fa-solid fa-phone"></i> +91 9258508368</p>
+                    <p><i class="fa-solid fa-envelope"></i> imsachin0606@gmail.com</p>
+                    <p><i class="fa-solid fa-location-dot"></i> Shamli, Uttar Pradesh</p>
                 </div>
             </div>
-        </div>
-    </section>
-    <section class="about-vision">
-        <div class="vision-card">
-            <div>
-                <p class="about-hero-title">OUR VISION</p>
-                <h2>Creating visual stories that feel timeless.</h2>
+            <div class="footer-bottom">
+                <p>© 2026 ShutterPro. All rights reserved.</p>
             </div>
-            <a href="gallery.html" class="hero-cta secondary"><i class="fa-solid fa-arrow-right"></i>Explore More</a>
-        </div>
-    </section>
-    <footer class="site-footer">
-        <div class="footer-container">
-            <div class="footer-brand">
-                <a href="index.html" class="logo">
-                    <span class="logo-mark">S</span>
-                    <span class="logo-text">ShutterPro</span>
-                </a>
-                <p>Capturing life’s most beautiful moments with creativity, emotion, and timeless style.</p>
-            </div>
-            <div class="footer-links">
-                <h3>Quick Links</h3>
-                <a href="index.html">Home</a>
-                <a href="about.html">About</a>
-                <a href="Service.html">Services</a>
-                <a href="gallery.html">Gallery</a>
-                <a href="contact.html">contact</a>
-            </div>
-            <div class="footer-contact">
-                <p><i class="fa-solid fa-phone"></i> +91 9258508368</p>
-                <p><i class="fa-solid fa-envelope"></i> imsachin0606@gmail.com</p>
-                <p><i class="fa-solid fa-location-dot"></i> Shamli, Uttar Pradesh</p>
-            </div>
-        </div>
-        <div class="footer-bottom">
-            <p>© 2026 ShutterPro. All rights reserved.</p>
-        </div>
-    </footer>
+        </footer>
+    </div>
     <script src="scripct.js"></script>
 </body>
 

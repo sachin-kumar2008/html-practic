@@ -67,30 +67,110 @@
     }
 }
 
-.about-stats:hover{
-    transform:translateY(-10px) scale(1.05);
-    transition:.4s;
-    box-shadow:0 0 30px rgba(247,183,51,.4);
+.about-stats:hover {
+    transform: translateY(-10px) scale(1.05);
+    transition: .4s;
+    box-shadow: 0 0 30px rgba(247, 183, 51, .4);
 }
 
-@keyframes slideRight{
-    from{
-        opacity:0;
-        transform:translateX(-120px);
+@keyframes slideRight {
+    from {
+        opacity: 0;
+        transform: translateX(-120px);
     }
-    to{
-        opacity:1;
-        transform:translateX(0);
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
     }
 }
 
-        /* small responsive tweak */
-        @media (max-width:700px) {
-            .left-side {
-                display: none
-            }
+.page-loader {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    background: linear-gradient(135deg, #111827 0%, #0f172a 50%, #1f2937 100%);
+    color: #f8fafc;
+    transition: opacity .4s ease, visibility .4s ease;
+}
 
-            .form-box {
-                padding: 18px
-            }
-        }
+.page-loader.hidden {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+.page-loader p {
+    font-size: 1rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #e2e8f0;
+}
+
+.loader-ring {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    border: 4px solid rgba(255, 255, 255, 0.2);
+    border-top-color: #f59e0b;
+    animation: spinLoader 1s linear infinite;
+    box-shadow: 0 0 25px rgba(245, 158, 11, 0.35);
+}
+
+.page-content {
+    opacity: 0;
+    transition: opacity .6s ease;
+}
+
+body.page-loaded .page-content {
+    opacity: 1;
+}
+
+@keyframes spinLoader {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* services loading animation */
+.card-service {
+    opacity: 0;
+    transform: translateY(30px);
+    animation: cardFadeUp 0.7s ease forwards;
+}
+
+/* staggered delays for service cards */
+.service-box1 .card-service:nth-child(1) { animation-delay: 0.08s; }
+.service-box1 .card-service:nth-child(2) { animation-delay: 0.16s; }
+.service-box1 .card-service:nth-child(3) { animation-delay: 0.24s; }
+.service-box1 .card-service:nth-child(4) { animation-delay: 0.32s; }
+.service-box1 .card-service:nth-child(5) { animation-delay: 0.40s; }
+.service-box1 .card-service:nth-child(6) { animation-delay: 0.48s; }
+
+@keyframes cardFadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* small responsive tweak */
+@media (max-width:700px) {
+    .left-side {
+        display: none;
+    }
+
+    .form-box {
+        padding: 18px;
+    }
+}

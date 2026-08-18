@@ -12,117 +12,120 @@
 </head>
 
 <body>
-   
-<body>
-   
-<body>
-    <header>
-        <div class="navbar">
-            <div class="nav-inner-section-border">
-                <div class="brand-row">
+    <div class="page-loader" id="page-loader" aria-live="polite" aria-label="Loading page">
+        <div class="loader-ring"></div>
+        <p>Loading ShutterPro...</p>
+    </div>
+
+    <div class="page-content">
+        <header>
+            <div class="navbar">
+                <div class="nav-inner-section-border">
+                    <div class="brand-row">
+                        <a href="index.html" class="logo">
+                            <span class="logo-mark">S</span>
+                            <span class="logo-text">ShutterPro</span>
+                        </a>
+                        <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="nav-menu" aria-expanded="false" aria-label="Toggle navigation menu">
+                            <i class="fas fa-bars"></i>
+                        </button>
+                        <nav class="nav-menu" id="nav-menu">
+                            <a href="index.html">Home</a>
+                            <a href="about.html">About</a>
+                            <a href="Service.html">Services</a>
+                            <a href="gallery.html">Gallery</a>
+                            <a href="contact.html" class="active">Contact</a>
+                        </nav>
+                    </div>
+                    <div class="nav-buttons">
+                        <a class="login-btn" href="contact.html"><i class="fa-solid fa-camera"></i>Book a Shoot</a>
+                        <button class="theme-toggle" id="themeToggleBtn" aria-label="Toggle dark mode">🌙</button>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <section class="contact">
+            <div class="left-side">
+                <h1>Get In Touch</h1>
+                <div class="line"></div>
+                <p>
+                    Have a project in mind? Let's work together
+                    and create something beautiful.
+                </p>
+                <div class="info-footer">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <div>
+                        <h3>Location</h3>
+                        <span>123 Photography Street</span>
+                        <span>utter pardesh shamli 247776</span>
+                    </div>
+                </div>
+                <div class="info-footer">
+                    <i class="fa-solid fa-phone"></i>
+                    <div>
+                        <h3>Phone</h3>
+                        <span>91+9258508368</span>
+                    </div>
+                </div>
+                <div class="info-footer">
+                    <i class="fa-solid fa-envelope"></i>
+                    <div>
+                        <h3>Email</h3>
+                        <span>imsachin0606@gmail.com</span>
+                    </div>
+                </div>
+                <div class="info-footer">
+                    <i class="fa-regular fa-clock"></i>
+                    <div>
+                        <h3>Hours</h3>
+                        <span>Mon - Sat: 9AM - 5PM</span>
+                    </div>
+                </div>
+            </div>
+            <div class="form-box">
+                <h2>Send Me a Message</h2>
+                <form>
+                    <input type="text" placeholder="Full Name" id="name">
+                    <input type="email" placeholder="Email Address" id="email">
+                    <input type="text" placeholder="Phone Number" id="phone">
+                    <input type="text" placeholder="Subject" id="subject">
+                    <textarea placeholder="Message" id="message"></textarea>
+                    <button type="button" class="submit-btn" id="sendBtn">
+                        <span class="btn-text">Send Message</span>
+                        <i class="fa-solid fa-paper-plane btn-icon"></i>
+                    </button>
+                </form>
+            </div>
+        </section>
+        <footer class="site-footer">
+            <div class="footer-container">
+                <div class="footer-brand">
                     <a href="index.html" class="logo">
                         <span class="logo-mark">S</span>
                         <span class="logo-text">ShutterPro</span>
                     </a>
-                    <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="nav-menu" aria-expanded="false" aria-label="Toggle navigation menu">
-                        <i class="fas fa-bars"></i>
-                    </button>
-                    <nav class="nav-menu" id="nav-menu">
-                        <a href="index.html">Home</a>
-                        <a href="about.html" class="active">About</a>
-                        <a href="Service.html">Services</a>
-                        <a href="gallery.html">Gallery</a>
-                        <a href="contact.html">Contact</a>
-                    </nav>
+                    <p>Capturing life’s most beautiful moments with creativity, emotion, and timeless style.</p>
                 </div>
-                <div class="nav-buttons">
-                    <a class="login-btn" href="contact.html"><i class="fa-solid fa-camera"></i>Book a Shoot</a>
-                    <button class="theme-toggle" id="themeToggleBtn" aria-label="Toggle dark mode">🌙</button>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="Service.html">Services</a>
+                    <a href="gallery.html">Gallery</a>
+                    <a href="contact.html">contact</a>
                 </div>
-            </div>
-        </div>
-    </header>
-    <section class="contact">
-        <div class="left-side">
-            <h1>Get In Touch</h1>
-            <div class="line"></div>
-            <p>
-                Have a project in mind? Let's work together
-                and create something beautiful.
-            </p>
-            <div class="info-footer">
-                <i class="fa-solid fa-location-dot"></i>
-                <div>
-                    <h3>Location</h3>
-                    <span>123 Photography Street</span>
-                    <span>utter pardesh shamli 247776</span>
+                <div class="footer-contact">
+                    <h3>Contact</h3>
+                    <p><i class="fa-solid fa-phone"></i> +91 9258508368</p>
+                    <p><i class="fa-solid fa-envelope"></i> imsachin0606@gmail.com</p>
+                    <p><i class="fa-solid fa-location-dot"></i> Shamli, Uttar Pradesh</p>
                 </div>
             </div>
-            <div class="info-footer">
-                <i class="fa-solid fa-phone"></i>
-                <div>
-                    <h3>Phone</h3>
-                    <span>91+9258508368</span>
-                </div>
+            <div class="footer-bottom">
+                <p>© 2026 ShutterPro. All rights reserved.</p>
             </div>
-            <div class="info-footer">
-                <i class="fa-solid fa-envelope"></i>
-                <div>
-                    <h3>Email</h3>
-                    <span>imsachin0606@gmail.com</span>
-                </div>
-            </div>
-            <div class="info-footer">
-                <i class="fa-regular fa-clock"></i>
-                <div>
-                    <h3>Hours</h3>
-                    <span>Mon - Sat: 9AM - 5PM</span>
-                </div>
-            </div>
-        </div>
-        <div class="form-box">
-            <h2>Send Me a Message</h2>
-            <form>
-                <input type="text" placeholder="Full Name" id="name">
-                <input type="email" placeholder="Email Address" id="email">
-                <input type="text" placeholder="Phone Number" id="phone">
-                <input type="text" placeholder="Subject" id="subject">
-                <textarea placeholder="Message" id="message"></textarea>
-                <button type="button" class="submit-btn" id="sendBtn">
-                    <span class="btn-text">Send Message</span>
-                    <i class="fa-solid fa-paper-plane btn-icon"></i>
-                </button>
-            </form>
-        </div>
-    </section>
-    <footer class="site-footer">
-        <div class="footer-container">
-            <div class="footer-brand">
-                <a href="index.html" class="logo">
-                    <span class="logo-mark">S</span>
-                    <span class="logo-text">ShutterPro</span>
-                </a>
-                <p>Capturing life’s most beautiful moments with creativity, emotion, and timeless style.</p>
-            </div>
-            <div class="footer-links">
-                <h3>Quick Links</h3>
-                <a href="index.html">Home</a>
-                <a href="about.html">About</a>
-                <a href="Service.html">Services</a>
-                <a href="gallery.html">Gallery</a>
-                <a href="contact.html">contact</a>
-            </div>
-            <div class="footer-contact">
-               <h3>Contact</h3>
-               <p><i class="fa-solid fa-phone"></i> +91 9258508368</p>
-               <p><i class="fa-solid fa-envelope"></i> imsachin0606@gmail.com</p>
-               <p><i class="fa-solid fa-location-dot"></i> Shamli, Uttar Pradesh</p>
-            </div>
-        </div>
-        <div class="footer-bottom">
-            <p>© 2026 ShutterPro. All rights reserved.</p>
-        </div>
-    </footer>
+        </footer>
+    </div>
     <script src="scripct.js"></script>
 </body>
 

@@ -1,8 +1,6 @@
-@import url("css/responsive.css");
 
-/* ===========================================================
-   Base Reset
-=========================================================== */
+
+
 * {
     margin: 0;
     padding: 0;
@@ -21,9 +19,7 @@ img {
     display: block;
 }
 
-/* ===========================================================
-   Header / Navbar
-=========================================================== */
+
 header {
     background: #020304;
     color: #ffffff;
@@ -124,7 +120,6 @@ header {
     gap: 16px;
 }
 
-/* ----- Buttons ----- */
 .nav-buttons {
     display: flex;
     align-items: center;
@@ -182,9 +177,7 @@ header {
     object-fit: cover;
 }
 
-/* ===========================================================
-   Hero Section (Home)
-=========================================================== */
+
 .hero-section {
     position: relative;
     background-image: url('image3.png');
@@ -243,9 +236,6 @@ header {
     box-shadow: 0 24px 60px rgba(0, 0, 0, 0.28);
 }
 
-/* ===========================================================
-   Services (Home section)
-=========================================================== */
 .services {
     width: 100%;
     padding: 65px 8%;

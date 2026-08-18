@@ -18,6 +18,20 @@ function sendMail() {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
+    const loader = document.getElementById('page-loader');
+
+    const hideLoader = () => {
+        if (loader) {
+            loader.classList.add('hidden');
+        }
+        document.body.classList.add('page-loaded');
+    };
+
+    if (document.readyState === 'complete') {
+        hideLoader();
+    } else {
+        window.addEventListener('load', hideLoader, { once: true });
+    }
 
     // ===== Menu Toggle =====
     const menuToggles = document.querySelectorAll('.menu-toggle');

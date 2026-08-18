@@ -10,34 +10,38 @@
 </head>
 
 <body>
-    <header>
-        <div class="navbar">
-            <div class="nav-inner-section-border">
-                <div class="brand-row">
-                    <a href="index.html" class="logo">
-                        <span class="logo-mark">S</span>
-                        <span class="logo-text">ShutterPro</span>
-                    </a>
-                    <button class="menu-toggle" id="menu-toggle">
-                        <i class="fas fa-bars"></i>
-                    </button>
-                    <nav class="nav-menu">
-                        <a href="index.html">Home</a>
-                        <a href="about.html">About</a>
-                        <a href="Service.html" class="active">Services</a>
-                        <a href="gallery.html">Gallery</a>
-                        <a href="contact.html">Contact</a>
-                    </nav>
+    <div class="page-loader" id="page-loader" aria-live="polite" aria-label="Loading page">
+        <div class="loader-ring"></div>
+        <p>Loading ShutterPro...</p>
+    </div>
+
+    <div class="page-content">
+        <header>
+            <div class="navbar">
+                <div class="nav-inner-section-border">
+                    <div class="brand-row">
+                        <a href="index.html" class="logo">
+                            <span class="logo-mark">S</span>
+                            <span class="logo-text">ShutterPro</span>
+                        </a>
+                        <button class="menu-toggle" id="menu-toggle" aria-controls="nav-menu" aria-expanded="false" aria-label="Toggle navigation menu">
+                            <i class="fas fa-bars"></i>
+                        </button>
+                        <nav class="nav-menu" id="nav-menu">
+                            <a href="index.html">Home</a>
+                            <a href="about.html">About</a>
+                            <a href="Service.html" class="active">Services</a>
+                            <a href="gallery.html">Gallery</a>
+                            <a href="contact.html">Contact</a>
+                        </nav>
+                    </div>
+                    <div class="nav-buttons">
+                        <a class="login-btn" href="contact.html"><i class="fa-solid fa-camera"></i>Book a Shoot</a>
+                        <button class="theme-toggle" id="themeToggleBtn" aria-label="Toggle dark mode">🌙</button>
+                    </div>
                 </div>
-                <div class="nav-buttons">
-                    <a class="login-btn" href="contact.html"><i class="fa-solid fa-camera"></i>Book a Shoot</a>
-                    <button class="menu-toggle" id="menu-toggle">
-                        <i class="fas fa-bars"></i>
-                    </button>
-                    <button class="theme-toggle" id="themeToggleBtn" aria-label="Toggle dark mode">🌙</button>
-                    <nav class="nav-menu">
-                </div>
-    </header>
+            </div>
+        </header>
     <section>
         <div class="service-inner-section">
             <div class="service-content">
@@ -166,6 +170,7 @@
             <p>© 2026 ShutterPro. All rights reserved.</p>
         </div>
     </footer>
+    </div>
     <script src="scripct.js?v=1.1"></script>
 </body>
 
